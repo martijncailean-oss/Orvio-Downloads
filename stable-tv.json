@@ -1,9 +1,9 @@
 {
-  "versionCode": 1178,
-  "versionName": "1.78",
-  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.78/Orvio-TV-1.78.apk",
+  "versionCode": 1179,
+  "versionName": "1.79",
+  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.79/Orvio-TV-1.79.apk",
   "sizeBytes": 11927992,
-  "sha256": "37c96fe81159c691654a9a7ff5b8b37e4fc47a930afb2f93e085be18fc346a56",
+  "sha256": "82c1183663db605a3b352586ad6e870e0a5e6100cb75e1ebeda892e25eb7b7d7",
   "minSdk": 26,
-  "notes": "# Orvio 1.78\n\n- Films zetten de tv nu ook op hun eigen beeldfrequentie (24p), zodat ze vloeiend lopen in plaats van te haperen op 60 Hz. Veel films geven hun beeldfrequentie niet mee; Orvio meet die nu nauwkeurig genoeg.\n- \"Intro overslaan\" in de tweede aflevering werkt nu ook met Dolby-geluid: Orvio vindt het einde van de intro en springt erheen, ook als je pas op het laatste moment drukt.\n- \"Samenvatting overslaan\" komt niet meer bij wat elke aflevering op dezelfde plek terugkomt, zoals de intro of een vaste openingssc\u00e8ne. Alleen nog bij een echte samenvatting van de vorige aflevering.\n"
+  "notes": "# Orvio 1.79\n\n- Na \"Intro overslaan\" in de tweede aflevering leert Orvio de intro nu ook betrouwbaar als het geluid via Dolby naar je tv gaat. Vanaf de aflevering erna springt hij er meteen overheen, en hij landt precies waar de intro eindigt.\n- \"Samenvatting overslaan\" verschijnt niet meer heel even als een intro na een openingssc\u00e8ne begint.\n"
 }
