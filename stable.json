@@ -1,9 +1,9 @@
 {
-  "versionCode": 176,
-  "versionName": "1.76",
-  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.76/Orvio-1.76.apk",
+  "versionCode": 177,
+  "versionName": "1.77",
+  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.77/Orvio-1.77.apk",
   "sizeBytes": 11977144,
-  "sha256": "13e9ae1f2e1f036f7a215fd6cbb2ee6b12eca591812fc42ccdfbd7c5831920dd",
+  "sha256": "e997f0b8de16f58710200f75a448345c5b4f91908b4e0782a0d5190a4c7f31cd",
   "minSdk": 26,
-  "notes": "# Orvio 1.76\n\n- Tv: Orvio leert de intro en de aftiteling van een serie nu aan het geluid in plaats van aan het beeld. Het beeld kopi\u00ebren liet de tv haperen.\n  - Na twee afleveringen kent Orvio de intro: \"Intro overslaan\" verschijnt zodra de intro begint en springt precies naar het einde.\n  - Vanaf de tweede aflevering verschijnt de volgende aflevering zodra de eindtune begint.\n  - Gaat het geluid als Dolby rechtstreeks naar je tv of soundbar, dan hoort Orvio het niet en gebruikt het wat het eerder leerde.\n- Tv: nieuwe instelling \"Beeldfrequentie aanpassen\" (Instellingen \u203a Afspelen, standaard aan). De tv schakelt naar de beeldfrequentie van de video (24, 25 of 50 Hz), zodat films en live-tv niet meer schokken. Op Google TV moet daarvoor ook Instellingen \u203a Weergave en geluid \u203a Gelijk houden met framesnelheid van content op Altijd staan; Orvio wijst je de weg.\n"
+  "notes": "# Orvio 1.77\n\n- Orvio leert een serie nu op elk apparaat aan het geluid, ook op telefoons, en per serietitel: dezelfde serie uit een andere lijst kent het meteen. Wat het leerde gaat met je account mee naar je andere apparaten.\n- Al in de tweede aflevering verschijnt \"Intro overslaan\", tien seconden nadat de intro begint. Orvio spoelt dan afgedekt en zonder geluid vooruit tot de intro ophoudt, en kent de intro vanaf dan.\n- Nieuw: \"Samenvatting overslaan\". Begint een aflevering met stukjes uit de vorige, dan springt Orvio naar waar de samenvatting ophoudt.\n- Orvio corrigeert zichzelf: spoel je vlak na \"Intro overslaan\" een stukje door of terug, dan eindigt de intro voortaan daar. Sluit je de kaart voor de volgende aflevering omdat die te vroeg kwam, dan reageert Orvio niet meer op dat stuk.\n- Dolby-geluid dat rechtstreeks naar je tv of soundbar gaat, hoort Orvio nu ook.\n- Orvio leert ook van openingen die je maar voor een deel zag, bijvoorbeeld als je halverwege verderging.\n- Nieuwe instelling \"Intro's en samenvattingen overslaan\" (Instellingen \u203a Afspelen, standaard uit): Orvio slaat ze dan vanzelf over zodra het ze kent.\n- Orvio onthoudt per serie welke taal en ondertitels je kiest; de volgende afleveringen beginnen daarmee.\n- Nieuwe instelling \"Gelijk volume\" (standaard aan): zenders, series en films klinken even hard. Orvio onthoudt het volume van elk, zodat het meteen goed is.\n"
 }
