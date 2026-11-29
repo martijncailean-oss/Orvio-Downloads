@@ -1,9 +1,9 @@
 {
-  "versionCode": 1181,
-  "versionName": "1.81",
-  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.81/Orvio-TV-1.81.apk",
+  "versionCode": 1182,
+  "versionName": "1.82",
+  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.82/Orvio-TV-1.82.apk",
   "sizeBytes": 11927992,
-  "sha256": "f02cb5512b4ba5194a2f314009b59271b8aeb27d18c0af641d645f09b9a9abb6",
+  "sha256": "c8881d84a68217080d6ba2f34e0f16c710c5bb774e1102fde7ae9859c1a6036e",
   "minSdk": 26,
-  "notes": "# Orvio 1.81\n\n- Bij het openen van Orvio was op sommige tv's een paar seconden een vaag spookbeeld van de intro te zien voordat de intro zelf begon. Dat is weg: het scherm blijft donker tot de intro start.\n"
+  "notes": "# Orvio 1.82\n\n- Past je tv zijn beeldfrequentie aan de film aan (24 Hz) of aan een tv-zender (50 Hz), dan schakelt Orvio nu om voordat je het eerste beeld ziet. Je ziet even een donker laadscherm, daarna begint de film vloeiend vanaf het begin. Het scherm wordt niet meer na een paar seconden film even zwart.\n"
 }
