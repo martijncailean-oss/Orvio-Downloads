@@ -1,9 +1,9 @@
 {
-  "versionCode": 1180,
-  "versionName": "1.80",
-  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.80/Orvio-TV-1.80.apk",
+  "versionCode": 1181,
+  "versionName": "1.81",
+  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.81/Orvio-TV-1.81.apk",
   "sizeBytes": 11927992,
-  "sha256": "04199be7e9307858e36dd1569000a0c7c6bb6397affdf8e48b203b43895886d4",
+  "sha256": "f02cb5512b4ba5194a2f314009b59271b8aeb27d18c0af641d645f09b9a9abb6",
   "minSdk": 26,
-  "notes": "# Orvio 1.80\n\n- Gaat het geluid via Dolby naar je tv of soundbar, dan leert Orvio de intro van een serie nu ook als je in de tweede aflevering op \"Intro overslaan\" drukt. Vanaf de aflevering erna springt hij er meteen overheen.\n"
+  "notes": "# Orvio 1.81\n\n- Bij het openen van Orvio was op sommige tv's een paar seconden een vaag spookbeeld van de intro te zien voordat de intro zelf begon. Dat is weg: het scherm blijft donker tot de intro start.\n"
 }
