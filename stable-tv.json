@@ -1,9 +1,9 @@
 {
-  "versionCode": 1182,
-  "versionName": "1.82",
-  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.82/Orvio-TV-1.82.apk",
+  "versionCode": 1183,
+  "versionName": "1.83",
+  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.83/Orvio-TV-1.83.apk",
   "sizeBytes": 11927992,
-  "sha256": "c8881d84a68217080d6ba2f34e0f16c710c5bb774e1102fde7ae9859c1a6036e",
+  "sha256": "b91753efed2200fab2e37c2e18267bfce2899e080591b31503b5d4dfb3bfe46a",
   "minSdk": 26,
-  "notes": "# Orvio 1.82\n\n- Past je tv zijn beeldfrequentie aan de film aan (24 Hz) of aan een tv-zender (50 Hz), dan schakelt Orvio nu om voordat je het eerste beeld ziet. Je ziet even een donker laadscherm, daarna begint de film vloeiend vanaf het begin. Het scherm wordt niet meer na een paar seconden film even zwart.\n"
+  "notes": "# Orvio 1.83\n\n- Films en series beginnen weer snel op een tv die zijn beeldfrequentie aanpast (24 Hz): Orvio leest de beeldfrequentie nu uit het bestand zelf, en de tv schakelt om terwijl de film nog laadt. Van kiezen tot beeld duurt het nu ongeveer 3 seconden in plaats van 8,5, en je mist niets van het begin.\n- Naast \u221230 en +30 staan nu knoppen voor de vorige en de volgende aflevering van een serie: \u00e9\u00e9n klik en je kijkt de andere aflevering. Op de tv en op de telefoon.\n"
 }
