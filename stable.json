@@ -1,9 +1,9 @@
 {
-  "versionCode": 183,
-  "versionName": "1.83",
-  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.83/Orvio-1.83.apk",
+  "versionCode": 184,
+  "versionName": "1.84",
+  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.84/Orvio-1.84.apk",
   "sizeBytes": 11993528,
-  "sha256": "eeb2f10dddda2ad537853369bcc63083c92f9786d67d99156612ae51a2e70557",
+  "sha256": "ee71e977f6c8843eb2cd27668a758e972ce6206e59a7ce247c114bb35d5080e0",
   "minSdk": 26,
-  "notes": "# Orvio 1.83\n\n- Films en series beginnen weer snel op een tv die zijn beeldfrequentie aanpast (24 Hz): Orvio leest de beeldfrequentie nu uit het bestand zelf, en de tv schakelt om terwijl de film nog laadt. Van kiezen tot beeld duurt het nu ongeveer 3 seconden in plaats van 8,5, en je mist niets van het begin.\n- Naast \u221230 en +30 staan nu knoppen voor de vorige en de volgende aflevering van een serie: \u00e9\u00e9n klik en je kijkt de andere aflevering. Op de tv en op de telefoon.\n"
+  "notes": "# Orvio 1.84\n\n- \"Intro overslaan\" verschijnt alleen nog als Orvio het intro echt herkent. Bij een serie waarvan Orvio het intro nog niet kende, stond de knop al in de eerste minuten in beeld terwijl het verhaal liep, en een druk sloeg dan een stuk van de aflevering over. Orvio leert het intro door het begin van afleveringen te vergelijken: vanaf de tweede aflevering die je vanaf het begin kijkt, komt de knop precies bij het intro.\n- Op de tv kies je \"Intro overslaan\" nu gewoon met OK. Omhoog (\u25b2) werkt ook nog.\n- De menuknoppen bovenaan het tv-scherm (Start, Live-tv, Films, Series, Radio) zijn groter.\n"
 }
