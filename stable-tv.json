@@ -1,9 +1,9 @@
 {
-  "versionCode": 1185,
-  "versionName": "1.85",
-  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.85/Orvio-TV-1.85.apk",
-  "sizeBytes": 11927992,
-  "sha256": "f604aae7650e9eb676fbeb80ba6bb04c4050b050d579ba12110fea531c8b49e1",
+  "versionCode": 1186,
+  "versionName": "1.86",
+  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.86/Orvio-TV-1.86.apk",
+  "sizeBytes": 11944376,
+  "sha256": "135f9e440dc31b716aac64edc9006a499012c0cfbb17914b3ff36f3e5e8e5a1b",
   "minSdk": 26,
-  "notes": "# Orvio 1.85\n\n- Op de tv geeft Orvio bij \"Verder kijken\" nu naast de poster ook een liggende afbeelding van de film of serie door. Een startscherm met liggende kaarten toont daardoor het hele beeld, in plaats van een bijgesneden poster waarvan de titel wegvalt.\n- Wat al in de rij \"Verder kijken\" stond, krijgt die afbeelding vanzelf, kort nadat je Orvio opent. Je hoeft het niet opnieuw te kijken.\n"
+  "notes": "# Orvio 1.86\n\n- Op de tv: kies je op het startscherm een film of serie bij \"Verder kijken\", dan speelt Orvio meteen verder waar je was. Voorheen opende eerst de pagina van de titel en moest je nog op Hervatten drukken. Een nieuwe aflevering opent nog steeds de seriepagina.\n- Op de tv geeft Orvio je favoriete zenders door als zenderrij aan het startscherm, in jouw volgorde. Kies je er een, dan begint die zender direct. Wijzig je je favorieten of hun volgorde, dan past de rij zich vanzelf aan.\n"
 }
