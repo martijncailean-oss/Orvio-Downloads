@@ -1,9 +1,9 @@
 {
-  "versionCode": 1189,
-  "versionName": "1.89",
-  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.89/Orvio-TV-1.89.apk",
-  "sizeBytes": 11927992,
-  "sha256": "c652f04e1efede0e92037f72ce376af1b746da1088d3be97ec354c104f8473c2",
+  "versionCode": 1190,
+  "versionName": "1.90",
+  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.90/Orvio-TV-1.90.apk",
+  "sizeBytes": 11944376,
+  "sha256": "9ca430835c7517ec0bbf74d1ee81f9cc04c0179b7a843fbe566a2c61366514a2",
   "minSdk": 26,
-  "notes": "# Orvio 1.89\n\n- Op de tv: \"Lijst wissen\" bij Recente zenders wist nu alleen die zenders. Voorheen wiste die knop ook alles wat je keek, waar je was, en alle Orvio-kaarten bij \"Verder kijken\" op het startscherm. \"Lijst wissen\" bij Laatst bekeken werkt zoals eerst.\n"
+  "notes": "# Orvio 1.90\n\n- Op de tv: een knop die je met de afstandsbediening verlaat, zoals \"Downloaden\" of \"Favoriet\" bij een film, flikkert niet meer even rood. Dit geldt ook bij het kiezen van een profiel.\n"
 }
