@@ -1,9 +1,9 @@
 {
-  "versionCode": 187,
-  "versionName": "1.87",
-  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.87/Orvio-1.87.apk",
+  "versionCode": 188,
+  "versionName": "1.88",
+  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.88/Orvio-1.88.apk",
   "sizeBytes": 11993528,
-  "sha256": "1f79ff74a9a0b6a02fcf630fc2bbd756586c10a6c0713b062aab6e03ab52379d",
+  "sha256": "ff40feaaad4425a7d8cea661e824b1cca906d342d3bcf79ee07dbd10c2230ffa",
   "minSdk": 26,
-  "notes": "# Orvio 1.87\n\n- Op de tv klopt \"Verder kijken\" op het startscherm nu altijd met waar Orvio verder speelt. Keek je iets opnieuw vanaf het begin, of een andere aflevering, en stopte je binnen een minuut, dan bleef de kaart de oude plek tonen (bijvoorbeeld \"nog 37 min\") terwijl Orvio vanaf het begin speelde. Nu volgt de kaart je laatste plek.\n"
+  "notes": "# Orvio 1.88\n\n- Op de tv: heb je geen favoriete zenders, dan geeft Orvio je recente zenders door aan het startscherm, met de laatst bekeken zender vooraan. De zenderrij op het startscherm is dan nooit leeg, en de naam zegt welke het is (\"Favoriete zenders\" of \"Recente zenders\").\n- Op de tv: kies je op het startscherm een kaart bij \"Verder kijken\" of een zender, dan opent Orvio meteen met het profiel dat keek (anders het laatst gebruikte), zonder eerst \"Wie kijkt er?\" te vragen. Een profiel met pincode vraagt nog steeds de pincode.\n"
 }
