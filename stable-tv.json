@@ -1,9 +1,9 @@
 {
-  "versionCode": 1184,
-  "versionName": "1.84",
-  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.84/Orvio-TV-1.84.apk",
+  "versionCode": 1185,
+  "versionName": "1.85",
+  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.85/Orvio-TV-1.85.apk",
   "sizeBytes": 11927992,
-  "sha256": "23019358c9f4d62f4993aafc5500fc05d5fefe7d68ae7fcea3de8a0a15dcfb65",
+  "sha256": "f604aae7650e9eb676fbeb80ba6bb04c4050b050d579ba12110fea531c8b49e1",
   "minSdk": 26,
-  "notes": "# Orvio 1.84\n\n- \"Intro overslaan\" verschijnt alleen nog als Orvio het intro echt herkent. Bij een serie waarvan Orvio het intro nog niet kende, stond de knop al in de eerste minuten in beeld terwijl het verhaal liep, en een druk sloeg dan een stuk van de aflevering over. Orvio leert het intro door het begin van afleveringen te vergelijken: vanaf de tweede aflevering die je vanaf het begin kijkt, komt de knop precies bij het intro.\n- Op de tv kies je \"Intro overslaan\" nu gewoon met OK. Omhoog (\u25b2) werkt ook nog.\n- De menuknoppen bovenaan het tv-scherm (Start, Live-tv, Films, Series, Radio) zijn groter.\n"
+  "notes": "# Orvio 1.85\n\n- Op de tv geeft Orvio bij \"Verder kijken\" nu naast de poster ook een liggende afbeelding van de film of serie door. Een startscherm met liggende kaarten toont daardoor het hele beeld, in plaats van een bijgesneden poster waarvan de titel wegvalt.\n- Wat al in de rij \"Verder kijken\" stond, krijgt die afbeelding vanzelf, kort nadat je Orvio opent. Je hoeft het niet opnieuw te kijken.\n"
 }
