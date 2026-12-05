@@ -1,9 +1,9 @@
 {
-  "versionCode": 191,
-  "versionName": "1.91",
-  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.91/Orvio-1.91.apk",
+  "versionCode": 192,
+  "versionName": "1.92",
+  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.92/Orvio-1.92.apk",
   "sizeBytes": 11993528,
-  "sha256": "94e15c51a22a144c10072e6f54ddb668b6a411d99a8f20e682f4dad4650c85fb",
+  "sha256": "6fa71d2500900cd33b69c45623ca079e2926a28211c15707d2d982c2b24c733e",
   "minSdk": 26,
-  "notes": "# Orvio 1.91\n\n- Live-tv en radio bufferen veel minder. Stokt de stream van de provider, dan haalt Orvio hem binnen enkele seconden opnieuw op in plaats van pas na een halve minuut. Daarna speelt hij pas verder met genoeg voorraad om niet meteen weer stil te vallen. Dat geldt ook voor de radio in de auto.\n- Op de tv: een zender uit de lijst op volledig scherm zetten laadt niet meer opnieuw nadat het scherm van beeldfrequentie is gewisseld. Hij speelt meteen door.\n"
+  "notes": "# Orvio 1.92\n\n- Op de tv wordt het scherm niet meer zwart als je een zender aanklikt. Orvio onthoudt de beeldfrequentie van de zenders, zet de tv daar na het openingsfilmpje al op en houdt die vast, ook als je terug naar het menu gaat.\n- Alleen een film of serie met een andere beeldfrequentie laat de tv nog \u00e9\u00e9n keer omschakelen, voordat het eerste beeld komt: zo blijft het beeld vloeiend. Als je de film verlaat, gaat de tv terug naar de frequentie van de zenders.\n"
 }
