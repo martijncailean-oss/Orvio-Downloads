@@ -1,9 +1,9 @@
 {
-  "versionCode": 190,
-  "versionName": "1.90",
-  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.90/Orvio-1.90.apk",
+  "versionCode": 191,
+  "versionName": "1.91",
+  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.91/Orvio-1.91.apk",
   "sizeBytes": 11993528,
-  "sha256": "2fe294af783c0f40ffcf238841c3370ad47fb27ed0db4f5166bea5563a8fce42",
+  "sha256": "94e15c51a22a144c10072e6f54ddb668b6a411d99a8f20e682f4dad4650c85fb",
   "minSdk": 26,
-  "notes": "# Orvio 1.90\n\n- Op de tv: een knop die je met de afstandsbediening verlaat, zoals \"Downloaden\" of \"Favoriet\" bij een film, flikkert niet meer even rood. Dit geldt ook bij het kiezen van een profiel.\n"
+  "notes": "# Orvio 1.91\n\n- Live-tv en radio bufferen veel minder. Stokt de stream van de provider, dan haalt Orvio hem binnen enkele seconden opnieuw op in plaats van pas na een halve minuut. Daarna speelt hij pas verder met genoeg voorraad om niet meteen weer stil te vallen. Dat geldt ook voor de radio in de auto.\n- Op de tv: een zender uit de lijst op volledig scherm zetten laadt niet meer opnieuw nadat het scherm van beeldfrequentie is gewisseld. Hij speelt meteen door.\n"
 }
