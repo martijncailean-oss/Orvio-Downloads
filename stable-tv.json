@@ -1,9 +1,9 @@
 {
-  "versionCode": 1192,
-  "versionName": "1.92",
-  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.92/Orvio-TV-1.92.apk",
+  "versionCode": 1193,
+  "versionName": "1.93",
+  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.93/Orvio-TV-1.93.apk",
   "sizeBytes": 11944376,
-  "sha256": "625fc4b860812608ccba1df87cae839890d657d3754c034b4f54b63b9793d3d5",
+  "sha256": "e6b65dc6525c30bc942a35875337db028128358e9fdaa9de0231448b46bd50e1",
   "minSdk": 26,
-  "notes": "# Orvio 1.92\n\n- Op de tv wordt het scherm niet meer zwart als je een zender aanklikt. Orvio onthoudt de beeldfrequentie van de zenders, zet de tv daar na het openingsfilmpje al op en houdt die vast, ook als je terug naar het menu gaat.\n- Alleen een film of serie met een andere beeldfrequentie laat de tv nog \u00e9\u00e9n keer omschakelen, voordat het eerste beeld komt: zo blijft het beeld vloeiend. Als je de film verlaat, gaat de tv terug naar de frequentie van de zenders.\n"
+  "notes": "# Orvio 1.93\n\n- Geen zwarte schermen meer op de tv: Orvio laat de tv niet meer van beeldfrequentie wisselen. De tv volgt een film of zender alleen nog als dat kan zonder dat het scherm zwart wordt. Wie altijd perfect vloeiend beeld wil (en het even zwarte scherm voor lief neemt), zet in Instellingen, Afspelen \"Beeldfrequentie altijd aanpassen\" aan.\n- Zappen en het starten van films gaat sneller als een server van de provider blijft hangen: Orvio geeft zo'n verbinding na 2 seconden op en probeert meteen opnieuw, in plaats van 5 tot 15 seconden te wachten.\n- De verbinding met de provider wordt hergebruikt en het vorige kanaal wordt bij zappen meteen gesloten.\n- Een zender die de provider weigert (niet in het abonnement of verdwenen) toont meteen een melding, in plaats van een halve minuut te blijven proberen. Dat proberen liet de provider daarna ook goede zenders even weigeren.\n"
 }
