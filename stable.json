@@ -1,9 +1,9 @@
 {
-  "versionCode": 194,
-  "versionName": "1.94",
-  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.94/Orvio-1.94.apk",
+  "versionCode": 195,
+  "versionName": "1.95",
+  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.95/Orvio-1.95.apk",
   "sizeBytes": 12009912,
-  "sha256": "cc0c1a08a8bebc796e860f81835292435cb011caf647aba8958bc8a56e3d7235",
+  "sha256": "c01ba201f843589f2ac08dddc22010042528637621998322b7e7e12dc49d3aec",
   "minSdk": 26,
-  "notes": "# Orvio 1.94\n\n- Zappen zonder zwarte flits: bij het wisselen van zender blijft het beeld van de vorige zender staan tot de nieuwe begint, met de zendernaam en een laadteken erbij. Lukt de nieuwe zender niet, dan verdwijnt het oude beeld en zie je de melding.\n"
+  "notes": "# Orvio 1.95\n\n- Je downloads zijn makkelijk te vinden: Instellingen \u203a Downloads toont nu de gedownloade films en afleveringen zelf, met een knop om ze te kijken. Tik je op een melding van Orvio over een download, dan kom je ook direct bij je downloads.\n- Downloads die nog binnenkomen zie je live: hoeveel procent klaar is, hoeveel MB of GB van het totaal al binnen is, de snelheid en hoe lang het nog duurt. Je kunt ze daar ook pauzeren of annuleren.\n- Op de tv is Picture-in-Picture weg: de knop ervoor is verdwenen, en met de Home-knop verlaat je Orvio gewoon in plaats van dat het beeld klein in een hoek verder speelt.\n"
 }
