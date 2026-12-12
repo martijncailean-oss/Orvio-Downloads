@@ -1,9 +1,9 @@
 {
-  "versionCode": 1195,
-  "versionName": "1.95",
-  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.95/Orvio-TV-1.95.apk",
+  "versionCode": 1196,
+  "versionName": "1.96",
+  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.96/Orvio-TV-1.96.apk",
   "sizeBytes": 11944376,
-  "sha256": "a33668305fc9443d5fdffbe79a12a721e086052cc8745df6d7ea72cb8d65e5b6",
+  "sha256": "ab790c2896868bdb422913cb9f9e9eb6cfdc297a8fe234d015ff834440f8c327",
   "minSdk": 26,
-  "notes": "# Orvio 1.95\n\n- Je downloads zijn makkelijk te vinden: Instellingen \u203a Downloads toont nu de gedownloade films en afleveringen zelf, met een knop om ze te kijken. Tik je op een melding van Orvio over een download, dan kom je ook direct bij je downloads.\n- Downloads die nog binnenkomen zie je live: hoeveel procent klaar is, hoeveel MB of GB van het totaal al binnen is, de snelheid en hoe lang het nog duurt. Je kunt ze daar ook pauzeren of annuleren.\n- Op de tv is Picture-in-Picture weg: de knop ervoor is verdwenen, en met de Home-knop verlaat je Orvio gewoon in plaats van dat het beeld klein in een hoek verder speelt.\n"
+  "notes": "# Orvio 1.96\n\n- Geen internet? Heb je downloads klaarstaan, dan opent Orvio meteen bij je downloads, zodat je direct kunt kijken. Heb je niets gedownload, dan zie je bovenin dat je offline bent en dat je verbinding met internet nodig hebt.\n- Zolang je offline bent, blijft die melding bovenin staan, met een knop naar je downloads als je die hebt. Zodra je weer internet hebt, verdwijnt de melding vanzelf.\n"
 }
