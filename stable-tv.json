@@ -1,9 +1,9 @@
 {
-  "versionCode": 1197,
-  "versionName": "1.97",
-  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.97/Orvio-TV-1.97.apk",
+  "versionCode": 1198,
+  "versionName": "1.98",
+  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.98/Orvio-TV-1.98.apk",
   "sizeBytes": 11944376,
-  "sha256": "34ddbc8fc95238d1583f369256563ff074bce8c5fac9dce5b8b4724180b0711f",
+  "sha256": "60e941e1ac994171e979d14414ecc63125783000c2f2e6e828a18f9a6181775a",
   "minSdk": 26,
-  "notes": "# Orvio 1.97\n\n- Je favorieten, kijkposities en bekeken-vinkjes blijven bewaard als synchroniseren even mislukt of traag is. Een afspeellijst komt niet meer bij het account van iemand anders terecht. Op telefoon en tv.\n- Staat automatisch vernieuwen aan, dan blijft dat ingepland, ook na een mislukte keer of als je Orvio verlaat. Op telefoon en tv.\n- Heb je een aflevering uitgekeken, dan start Laatst bekeken of de knop op de seriepagina de volgende, ook in een nieuw seizoen. Een aflevering die je half hebt gekeken gaat verder waar je was. Op telefoon en tv.\n- Slaaptimer: de keuze Einde van deze aflevering laat de aflevering uitlopen en stopt daarna. De volgende start dan niet vanzelf. Op telefoon en tv, alleen bij afleveringen.\n- Kijk je een gedownloade aflevering uit en is de aflevering erna ook gedownload, dan speelt die vanzelf, ook zonder internet. Op telefoon en tv.\n- Zet je na het einde van een aflevering het scherm uit, of ga je naar een andere app, dan start de volgende niet meer ongevraagd. Het aftellen gaat verder als je terug bent. Op telefoon en tv.\n- Op de telefoon staan je favoriete zenders bij Start in de volgorde die je zelf hebt gekozen. Alleen telefoon.\n"
+  "notes": "# Orvio 1.98\n\n- Kinderprofiel: Downloads toont alleen wat het kind mag zien, ook zonder internet. Vorige en volgende slaan verborgen afleveringen over. De lijst met afleveringen kan zulke titels nog wel tonen en afspelen. Op telefoon en tv.\n- Verwijder je ook je laatste afspeellijst op een toestel, dan verdwijnt hij ook op je andere toestellen. Werk al je toestellen bij: een toestel op 1.97 of ouder kan hem terugzetten of iets overschrijven. Log je opnieuw in op een toestel waar de oude lijst nog op staat, dan kan hij terugkomen. Verwijder hem daar dan ook. Op telefoon en tv.\n- Zeldzaam: kon een toestel zijn afspeellijst onder een oudere versie nooit naar je account versturen, dan kan die na de update verdwijnen. Bewaar daarom voor het bijwerken de inloggegevens van je afspeellijsten. Is een lijst weg, voer hem dan opnieuw in.\n- Slaan twee toestellen tegelijk iets op, dan overschrijven ze elkaars afspeellijsten, favorieten en kijkposities niet meer, als ze allebei op 1.98 staan. Op telefoon en tv.\n- Orvio merkt vliegtuigstand, ook als de app al open is. Op telefoon en tv.\n- Op de telefoon staat de melding Reconnecting nu los van de pauzeknop.\n"
 }
