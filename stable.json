@@ -1,9 +1,9 @@
 {
-  "versionCode": 196,
-  "versionName": "1.96",
-  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.96/Orvio-1.96.apk",
+  "versionCode": 197,
+  "versionName": "1.97",
+  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v1.97/Orvio-1.97.apk",
   "sizeBytes": 12009912,
-  "sha256": "7fbb4a7cb996629aa18500fe2257d62e5b33fc187f8a09b6393f9f7de1a71f4d",
+  "sha256": "9c81adaba0c2b019bb113a03aa6d06309f1dbbe98c0b37bbd53df4119ab0f4cc",
   "minSdk": 26,
-  "notes": "# Orvio 1.96\n\n- Geen internet? Heb je downloads klaarstaan, dan opent Orvio meteen bij je downloads, zodat je direct kunt kijken. Heb je niets gedownload, dan zie je bovenin dat je offline bent en dat je verbinding met internet nodig hebt.\n- Zolang je offline bent, blijft die melding bovenin staan, met een knop naar je downloads als je die hebt. Zodra je weer internet hebt, verdwijnt de melding vanzelf.\n"
+  "notes": "# Orvio 1.97\n\n- Je favorieten, kijkposities en bekeken-vinkjes blijven bewaard als synchroniseren even mislukt of traag is. Een afspeellijst komt niet meer bij het account van iemand anders terecht. Op telefoon en tv.\n- Staat automatisch vernieuwen aan, dan blijft dat ingepland, ook na een mislukte keer of als je Orvio verlaat. Op telefoon en tv.\n- Heb je een aflevering uitgekeken, dan start Laatst bekeken of de knop op de seriepagina de volgende, ook in een nieuw seizoen. Een aflevering die je half hebt gekeken gaat verder waar je was. Op telefoon en tv.\n- Slaaptimer: de keuze Einde van deze aflevering laat de aflevering uitlopen en stopt daarna. De volgende start dan niet vanzelf. Op telefoon en tv, alleen bij afleveringen.\n- Kijk je een gedownloade aflevering uit en is de aflevering erna ook gedownload, dan speelt die vanzelf, ook zonder internet. Op telefoon en tv.\n- Zet je na het einde van een aflevering het scherm uit, of ga je naar een andere app, dan start de volgende niet meer ongevraagd. Het aftellen gaat verder als je terug bent. Op telefoon en tv.\n- Op de telefoon staan je favoriete zenders bij Start in de volgorde die je zelf hebt gekozen. Alleen telefoon.\n"
 }
