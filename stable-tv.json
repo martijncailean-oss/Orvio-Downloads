@@ -1,9 +1,9 @@
 {
-  "versionCode": 1200,
-  "versionName": "2.0",
-  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v2.0/Orvio-TV-2.0.apk",
-  "sizeBytes": 11960760,
-  "sha256": "062b0efb6764a926be3564140b66a4f1c097582e5d59a59e828dd41f2ed466e1",
+  "versionCode": 1201,
+  "versionName": "2.1",
+  "apkUrl": "https://github.com/martijncailean-oss/Orvio-Downloads/releases/download/v2.1/Orvio-TV-2.1.apk",
+  "sizeBytes": 11977144,
+  "sha256": "4e0a9b11188b09fc1c57ab18feaaea83e53c8d2a9471ff47628f3cadbb93feb7",
   "minSdk": 26,
-  "notes": "# Orvio 2.0\n\n- Beter zoeken: je vindt een titel ook zonder streepje, spatie of accent, en met de woorden in een andere volgorde. Zo vindt spiderman ook Spider-Man, en npo1 ook NPO 1. In films, series, zenders, tv-programma's en radio, op telefoon en tv.\n- Downloads: bij een aflevering zie je de serie, het seizoen en het nummer, en of je hem al hebt gezien. Ook films die je zag, krijgen Bekeken. Bij sommige zenderlijsten en oudere downloads blijft alleen de oude titel staan. Met Verwijder bekeken ruim je ze in \u00e9\u00e9n keer op. Je ziet eerst welke het zijn. Let op: ze zijn daarna weg voor iedereen op dit toestel. Staan meldingen aan, dan zie je op de telefoon ook als een download mislukt.\n- Kinderprofiel: keek je kind als laatste, dan opent een kaart van een volwassene op het startscherm van de tv niet meer vanzelf. Orvio vraagt eerst wie er kijkt. Zet wel een pincode op je eigen profiel, anders kan je kind dat profiel gewoon kiezen. Kies je op de telefoon een kinderprofiel, dan hoort een verboden film op de Chromecast te stoppen; controleer dat zelf even.\n- Na een wissel van profiel beginnen de zoektekst en de gekozen categorie weer leeg.\n- Chromecast: Stop en de slaaptimer horen nu ook de radio op de tv te stoppen. Dezelfde film opnieuw casten, pauze houden na even geen wifi en geluid op je telefoon bij een donker beeld zijn ook aangepakt. Dit is niet met een echte Chromecast getest.\n- Telefoon: de pagina Account is netter, de tekst wordt niet meer afgekapt.\n"
+  "notes": "# Orvio 2.1\n\n- Grote tv-gids: past de gids niet in het geheugen, dan laat Orvio eerst oude programma's, beschrijvingen en plaatjes weg, in plaats van de hele gids te weigeren. Ook meerdere gidsen delen nu het geheugen. Bij een grote gids of meerdere gidsen kunnen voorbije programma's en programma's ver vooruit ontbreken. Dit is getest met een testgids op een nagemaakte tv, niet op een echte tv of met de gids van een echte aanbieder.\n- Lukt een gids niet, dan probeert Orvio het later opnieuw en wacht steeds langer.\n- Pincode: verkeerde pincodes worden nu per profiel geteld.\n- Beveiliging: stuurt een beveiligd adres een download of tv-gids door naar een onbeveiligd adres, dan volgt Orvio dat alleen als je dat bij de playlist toestaat. Wat Orvio bewaart om je account gelijk te houden, staat nu versleuteld op je toestel.\n- Downloads: staat er een kinderprofiel op het toestel, dan noemen de downloadmeldingen geen titel. Mag een titel niet worden gedownload omdat de verbinding onbeveiligd is, dan zegt Orvio dat nu meestal erbij.\n"
 }
